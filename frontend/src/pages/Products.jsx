@@ -5,6 +5,7 @@ import { fetchProducts, deleteProduct, addProduct, updateProduct, resetOperation
 import ProductCard from '../components/ProductCard';
 import { Trash2, Plus, Edit2, Image as ImageIcon } from 'lucide-react';
 import axios from 'axios';
+import { API_BASE_URL } from '../lib/api';
 import Swal from 'sweetalert2';
 
 const Products = () => {
@@ -41,7 +42,7 @@ const Products = () => {
   useEffect(() => {
     const fetchCategoryImages = async () => {
       try {
-        const response = await axios.get('http://localhost:5000/api/categories/images');
+        const response = await axios.get(`${API_BASE_URL}/api/categories/images`);
         setCategoryImages(response.data);
       } catch (error) {
         console.error('Error fetching category images:', error);
@@ -99,7 +100,7 @@ const Products = () => {
     }
 
     try {
-      await axios.put(`http://localhost:5000/api/categories/images/${encodeURIComponent(editingCategory)}`, {
+      await axios.put(`${API_BASE_URL}/api/categories/images/${encodeURIComponent(editingCategory)}`, {
         imageUrl: categoryImageUrl.trim()
       });
       

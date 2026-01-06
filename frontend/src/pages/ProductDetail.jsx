@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import { addToCart } from '../features/cart/cartSlice';
 import axios from 'axios';
+import { API_BASE_URL } from '../lib/api';
 import { ArrowRight, ShieldCheck, Truck, Medal } from 'lucide-react';
 
 const ProductDetail = () => {
@@ -20,7 +21,7 @@ const ProductDetail = () => {
     if (productFromStore) return;
     const fetchProduct = async () => {
       try {
-        const response = await axios.get(`http://localhost:5000/api/products/${id}`);
+        const response = await axios.get(`${API_BASE_URL}/api/products/${id}`);
         setFetchedProduct(response.data);
       } catch {
         setError('Failed to fetch product');
