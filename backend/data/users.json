@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1767252055029",
+    "name": "Dhiraj Jagdale",
+    "email": "jagdaledhirajv@gmail.com",
+    "password": "pass1234",
+    "role": "user"
+  },
+  {
+    "id": "1767331305558",
+    "name": "prasad todkar",
+    "email": "prasad@todkar.com",
+    "password": "prasad",
+    "role": "user"
+  },
+  {
+    "id": "admin001",
+    "name": "Super Admin",
+    "email": "admin@2nine.com",
+    "password": "admin123",
+    "role": "superadmin"
+  }
+]

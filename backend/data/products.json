@@ -1,0 +1,194 @@
+[
+  {
+    "id": "1",
+    "name": "Pro Grade Cricket Bat",
+    "price": 13999,
+    "description": "English Willow cricket bat, Grade A, perfect for professional matches.",
+    "image": "https://www.anglarsports.com/wp-content/uploads/2024/04/Anglar-Killer-Edition-Face-New.webp",
+    "category": "Cricket"
+  },
+  {
+    "id": "2",
+    "name": "Leather Cricket Ball (Pack of 6)",
+    "price": 2499,
+    "description": "High-quality alum tanned leather balls suitable for day/night matches.",
+    "image": "https://cdn.shopify.com/s/files/1/0827/6249/8336/files/07-11-202500190.jpg?v=1763619330",
+    "category": "Cricket"
+  },
+  {
+    "id": "3",
+    "name": "Professional Football Size 5",
+    "price": 1499,
+    "description": "FIFA quality pro football, thermally bonded seamless surface.",
+    "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500&q=80",
+    "category": "Football"
+  },
+  {
+    "id": "4",
+    "name": "Football Studs - Pro Speed",
+    "price": 4999,
+    "description": "Lightweight football boots for firm ground, enhanced traction.",
+    "image": "https://images.unsplash.com/photo-1597274747316-808c6786c165?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGZvb3RiYWxsJTIwc3R1ZHN8ZW58MHx8MHx8fDA%3D",
+    "category": "Football"
+  },
+  {
+    "id": "5",
+    "name": "Pro Carbon Badminton Racket",
+    "price": 3999,
+    "description": "Full carbon graphite racket, lightweight with high tension stringing.",
+    "image": "https://plus.unsplash.com/premium_photo-1679825780076-bda159bcf0fd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8UHJvJTIwQ2FyYm9uJTIwQmFkbWludG9uJTIwUmFja2V0fGVufDB8fDB8fHww",
+    "category": "Badminton"
+  },
+  {
+    "id": "6",
+    "name": "NBA Official Basketball",
+    "price": 2999,
+    "description": "Official size and weight, indoor/outdoor composite leather.",
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500&q=80",
+    "category": "Basketball"
+  },
+  {
+    "id": "7",
+    "name": "Tennis Racket - Power Series",
+    "price": 8999,
+    "description": "Graphite composition for power and control. Pre-strung.",
+    "image": "https://images.unsplash.com/photo-1557493680-99ae26025be8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8VGVubmlzJTIwUmFja2V0fGVufDB8fDB8fHww",
+    "category": "Tennis"
+  },
+  {
+    "id": "8",
+    "name": "Yoga Mat Premium 6mm",
+    "price": 999,
+    "description": "Anti-slip texture, eco-friendly material, extra thick for comfort.",
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&q=80",
+    "category": "Fitness"
+  },
+  {
+    "id": "9",
+    "name": "Classic Football Jersey - Home Kit",
+    "price": 2499,
+    "description": "Premium polyester fabric with moisture-wicking technology. Official team design with embroidered logo and player number. Available in multiple sizes (S, M, L, XL, XXL). Perfect for matches and training sessions. Features breathable mesh panels and reinforced seams for durability.",
+    "image": "https://shop.realmadrid.com/_next/image?url=https%3A%2F%2Flegends.broadleafcloud.com%2Fapi%2Fasset%2Fcontent%2FRMCFMZ0899_01.jpg%3FcontextRequest%3D%257B%2522forceCatalogForFetch%2522%3Afalse%2C%2522forceFilterByCatalogIncludeInheritance%2522%3Afalse%2C%2522forceFilterByCatalogExcludeInheritance%2522%3Afalse%2C%2522applicationId%2522%3A%252201H4RD9NXMKQBQ1WVKM1181VD8%2522%2C%2522tenantId%2522%3A%2522REAL_MADRID%2522%257D&w=1920&q=75",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "10",
+    "name": "Football Jersey - Away Kit",
+    "price": 2499,
+    "description": "Lightweight and breathable jersey with mesh panels for enhanced ventilation. Features sublimated graphics and reinforced stitching. Ideal for hot weather conditions. Available in sizes S-XXL. Made from 100% recycled polyester. Official team colors with contrasting design.",
+    "image": "https://shop.realmadrid.com/_next/image?url=https%3A%2F%2Flegends.broadleafcloud.com%2Fapi%2Fasset%2Fcontent%2FCAMISETA-AUTHENTIC-FINAL%25201.jpg%3FcontextRequest%3D%257B%2522forceCatalogForFetch%2522%3Afalse%2C%2522forceFilterByCatalogIncludeInheritance%2522%3Afalse%2C%2522forceFilterByCatalogExcludeInheritance%2522%3Afalse%2C%2522applicationId%2522%3A%252201H4RD9NXMKQBQ1WVKM1181VD8%2522%2C%2522tenantId%2522%3A%2522REAL_MADRID%2522%257D&w=1920&q=75",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "11",
+    "name": "Cricket Jersey - Team Edition",
+    "price": 1999,
+    "description": "Professional-grade cricket jersey with collar design. Made from 100% polyester with UV protection (UPF 50+). Includes team badge and customizable name/number printing option. Available in sizes S-XXL. Features moisture-wicking technology and anti-odor properties. Perfect for long matches.",
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/0d0e6f130bb847999c68313f1757f8ae_9366/INDIA_T20_CRICKET_JERSEY_2026_Blue_KS9355_48_detail.jpg",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "12",
+    "name": "Basketball Jersey - Pro Style",
+    "price": 2199,
+    "description": "Authentic basketball jersey with tank top design. Premium mesh fabric for maximum comfort and airflow. Features side vents and official team colors. Perfect for court performance. Available in sizes S-XXL. Includes player number and name printing. Lightweight and quick-dry material.",
+    "image": "https://images.unsplash.com/photo-1580089595767-98745d7025c5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFza2V0YmFsbCUyMGplcnNleXxlbnwwfHwwfHx8MA%3D%3D",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "13",
+    "name": "Training Jersey - Performance Series",
+    "price": 1799,
+    "description": "Multi-sport training jersey with advanced moisture management. Lightweight and durable construction. Suitable for football, basketball, and general fitness activities. Available in various colors (Blue, Red, Black, White). Sizes S-XXL. Features stretch fabric for unrestricted movement.",
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/a093866c44154b59b3b97e46dfd25d78_9366/adidas_Training_PS_Tee_Grey_JL9979_01_laydown.jpg",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "14",
+    "name": "Football Jersey - Retro Classic",
+    "price": 2699,
+    "description": "Vintage-inspired football jersey with classic design elements. Premium cotton-polyester blend for comfort. Features retro team colors and traditional collar style. Limited edition design. Available in sizes S-XXL. Perfect for collectors and fans. Includes embroidered vintage logo.",
+    "image": "https://images.unsplash.com/photo-1683142028215-8529d43701fc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Rm9vdGJhbGwlMjBKZXJzZXklMjAtJTIwUmV0cm8lMjBDbGFzc2ljfGVufDB8fDB8fHww",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "15",
+    "name": "Cricket Jersey - Limited Edition",
+    "price": 2299,
+    "description": "Exclusive cricket jersey with premium fabric and elegant design. Features contrast piping, embroidered details, and professional fit. Perfect for tournaments and special matches. Available in sizes S-XXL. Includes matching cap. Made from premium moisture-wicking fabric with UV protection.",
+    "image": "https://fanaacs.com/cdn/shop/files/IndiaTestCricketJersey1_1000x.jpg?v=1764179932",
+    "category": "Sports Jersey"
+  },
+  {
+    "id": "1767334338797",
+    "name": "Black Arc KIT-BAG",
+    "price": 11980,
+    "description": "CrossFire Black Arc Cricket Kit Bag, the ultimate companion for cricket professionals who demand nothing but the best. The Black Arc seamlessly combines durability, functionality, and comfort in one stylish package",
+    "image": "https://www.anglarsports.com/wp-content/uploads/2024/07/Anglar-Black-Arc-Product-Oblique-New.webp",
+    "category": "Cricket"
+  },
+  {
+    "id": "1767335510916",
+    "name": "Nike Classic 2 Cushioned Over-the-Calf Socks",
+    "price": 698,
+    "description": "Cushioned Over-the-Calf Socks",
+    "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/08c6a692-a03d-438a-b155-dceea22f6ec3/U+NK+CLASSIC+II+CSH+OTC+TM+132.png",
+    "category": "Football"
+  },
+  {
+    "id": "1767596098172",
+    "name": "Nike Black and White Basketball Shoe.",
+    "price": 9998,
+    "description": "basketball shoes",
+    "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFza2V0YmFsbCUyMHNob2VzfGVufDB8fDB8fHww",
+    "category": "Basketball"
+  },
+  {
+    "id": "1767596253111",
+    "name": "Basketball Net",
+    "price": 500,
+    "description": "premium basketball net",
+    "image": "https://media.istockphoto.com/id/1064923584/photo/3d-rendering-of-two-basketball-nets-with-orange-hoops-in-front-and-side-views.webp?a=1&b=1&s=612x612&w=0&k=20&c=oEyPZrm0oJP52LlwVrZlPFrgzyiXcK592Yb6q3wXQ1U=",
+    "category": "Basketball"
+  },
+  {
+    "id": "1767596322370",
+    "name": "Plastic Shuttlecock",
+    "price": 100,
+    "description": "Plastic Shuttlecock",
+    "image": "https://images.unsplash.com/photo-1696250530563-70f39e532e10?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c2h1dHRsZWNvY2t8ZW58MHx8MHx8fDA%3D",
+    "category": "Badminton"
+  },
+  {
+    "id": "1767596670416",
+    "name": "Yonex V-100i Junior Badminton Shoes (Red Velvet/Night Shadow)",
+    "price": 1799,
+    "description": "Yonex V-100i Junior Badminton Shoes (Red Velvet/Night Shadow)",
+    "image": "https://sportsjam.in/media/catalog/product/cache/55430ddcc872b0174bafbe77d5985152/v/1/v100ijrrvns.jpg",
+    "category": "Badminton"
+  },
+  {
+    "id": "1767596762590",
+    "name": "Dumbbell",
+    "price": 397,
+    "description": "dumbbel",
+    "image": "https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZHVtYmJlbGxzfGVufDB8fDB8fHww",
+    "category": "Fitness"
+  },
+  {
+    "id": "1767596803176",
+    "name": "kettle",
+    "price": 299,
+    "description": "kettle",
+    "image": "https://images.unsplash.com/photo-1687041568037-dab13851ea14?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGR1bWJiZWxsc3xlbnwwfHwwfHx8MA%3D%3D",
+    "category": "Fitness"
+  },
+  {
+    "id": "1767602161369",
+    "name": "SASA M-series",
+    "price": 2998,
+    "description": "SASA M-Series Sports Sunglasses are the Top of the line premium sports sunglasses from the house of SASA.  The M-Series Sports Sunglasses boasts of cutting edge design and premium quality ensuring long lasting durability.",
+    "image": "https://sasaeyewear.com/cdn/shop/files/WhatsAppImage2025-01-16at12.55.17PM_1.jpg?v=1737037825",
+    "category": "Cricket"
+  }
+]
